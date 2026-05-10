@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم - Car Fix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <!-- Login Modal -->
+  <div class="login-modal" id="loginModal">
+    <div class="login-container">
+      <div class="login-header">
+        <div class="logo">🔧 CAR FIX</div>
+        <h2>لوحة التحكم</h2>
+        <p>أدخل كلمة المرور للدخول</p>
+      </div>
+      <form id="loginForm">
+        <div class="input-group">
+          <input type="password" id="password" placeholder="كلمة المرور" required>
+          <label>كلمة المرور</label>
+        </div>
+        <button type="submit" class="login-btn">دخول</button>
+        <div class="login-error" id="loginError"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard" id="dashboard" style="display: none;">
+    <!-- Header -->
+    <header class="dashboard-header">
+      <div class="header-left">
+        <h1>📊 لوحة التحكم</h1>
+        <span class="subtitle">إدارة طلبات العملاء والقطع</span>
+      </div>
+      <div class="header-right">
+        <button class="export-btn" id="exportBtn">📥 تصدير CSV</button>
+        <button class="logout-btn" id="logoutBtn">خروج</button>
+      </div>
+    </header>
+
+    <!-- Tabs Navigation -->
+    <div class="tabs-nav">
+      <button class="tab-btn active" data-tab="contacts">📞 الطلبات</button>
+      <button class="tab-btn" data-tab="parts">🔧 القطع</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card pending">
+        <div class="stat-number" id="pendingCount">0</div>
+        <div class="stat-label">قيد الانتظار</div>
+      </div>
+      <div class="stat-card progress">
+        <div class="stat-number" id="progressCount">0</div>
+        <div class="stat-label">جاري العمل</div>
+      </div>
+      <div class="stat-card done">
+        <div class="stat-number" id="doneCount">0</div>
+        <div class="stat-label">مكتمل</div>
+      </div>
+      <div class="stat-card total">
+        <div class="stat-number" id="totalCount">0</div>
+        <div class="stat-label">الإجمالي</div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <div class="search-group">
+        <input type="text" id="searchInput" placeholder="ابحث بالاسم أو الهاتف أو الخدمة...">
+        <button id="searchBtn">بحث</button>
+      </div>
+      <select id="statusFilter">
+        <option value="">جميع الحالات</option>
+        <option value="pending">قيد الانتظار</option>
+        <option value="in-progress">جاري العمل</option>
+        <option value="done">مكتمل</option>
+      </select>
+    </div>
+
+    <!-- Contacts Table -->
+    <div class="table-container">
+      <table id="contactsTable">
+        <thead>
+          <tr>
+            <th>التاريخ</th>
+            <th>الاسم</th>
+            <th>الهاتف</th>
+            <th>الخدمة</th>
+            <th>الحالة</th>
+            <th>الرسالة</th>
+            <th>الإجراءات</th>
+          </tr>
+        </thead>
+        <tbody id="contactsBody">
+          <tr>
+            <td colspan="7" class="no-data">لا توجد طلبات حالياً</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination" id="pagination"></div>
+
+    <!-- Loading -->
+    <div class="loading" id="loading">جاري التحميل...</div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

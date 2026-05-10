@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Fix | مركز صيانة السيارات - طنطا</title>
+  <link rel="stylesheet" href="style (2).css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-gear">⚙</div>
+      <span>Car Fix</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🔧</span>
+      <span class="logo-text">CAR FIX</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#services">خدماتنا</a></li>
+      <li><a href="#why-us">لماذا نحن</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+    <a href="tel:01110607837" class="nav-cta">اتصل الآن</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" onclick="closeMobile()">الرئيسية</a></li>
+      <li><a href="#services" onclick="closeMobile()">خدماتنا</a></li>
+      <li><a href="#why-us" onclick="closeMobile()">لماذا نحن</a></li>
+      <li><a href="#contact" onclick="closeMobile()">تواصل معنا</a></li>
+    </ul>
+    <a href="tel:01110607837" class="mobile-cta">📞 01110607837</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🏆 الأفضل في طنطا</div>
+      <h1 class="hero-title">
+        <span class="title-line">نصلح</span>
+        <span class="title-accent">سيارتك</span>
+        <span class="title-line">بإتقان</span>
+      </h1>
+      <p class="hero-sub">مركز متخصص في صيانة وإصلاح جميع أنواع السيارات المصرية والعربية بأحدث الأجهزة وأيدي خبيرة</p>
+      <div class="hero-actions">
+        <a href="tel:01110607837" class="btn-primary">📞 احجز موعدك الآن</a>
+        <a href="#services" class="btn-secondary">اكتشف خدماتنا</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="1500">0</span><span>+</span><p>عميل راضي</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="10">0</span><span>+</span><p>سنوات خبرة</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="30">0</span><span>+</span><p>خدمة متاحة</p></div>
+      </div>
+    </div>
+    <div class="hero-car">
+      <div class="car-anim">🚗</div>
+      <div class="car-shadow"></div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-inner">
+      <span>⚙ صيانة دورية</span>
+      <span>🔧 إصلاح موتور</span>
+      <span>🛢 تغيير زيت</span>
+      <span>🔋 بطاريات</span>
+      <span>❄ تكييف</span>
+      <span>🏎 فحص شامل</span>
+      <span>⚙ صيانة دورية</span>
+      <span>🔧 إصلاح موتور</span>
+      <span>🛢 تغيير زيت</span>
+      <span>🔋 بطاريات</span>
+      <span>❄ تكييف</span>
+      <span>🏎 فحص شامل</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">خدماتنا</span>
+        <h2>كل اللي سيارتك محتاجاه</h2>
+        <p>نقدم مجموعة شاملة من خدمات الصيانة والإصلاح بأعلى معايير الجودة</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-delay="0">
+          <div class="service-icon">🔧</div>
+          <h3>إصلاح الموتور</h3>
+          <p>تشخيص دقيق وإصلاح شامل لمحرك سيارتك بأحدث الأجهزة الإلكترونية</p>
+          <div class="service-arrow">←</div>
+        </div>
+        <div class="service-card" data-delay="100">
+          <div class="service-icon">🛢</div>
+          <h3>تغيير الزيت والفلاتر</h3>
+          <p>استخدام أفضل أنواع الزيوت العالمية وتغيير الفلاتر للحفاظ على عمر سيارتك</p>
+          <div class="service-arrow">←</div>
+        </div>
+        <div class="service-card" data-delay="200">
+          <div class="service-icon">❄</div>
+          <h3>صيانة التكييف</h3>
+          <p>فحص وصيانة وشحن غاز تكييف السيارة لضمان التبريد المثالي</p>
+          <div class="service-arrow">←</div>
+        </div>
+        <div class="service-card" data-delay="300">
+          
+        </div>
+          <div class="service-icon">🔋</div>
+          <h3>البطاريات والكهرباء</h3>
+          <p>فحص وتركيب البطاريات وإصلاح جميع مشاكل الكهرباء والسلك</p>
+          <div class="service-arrow">←</div>
+        </div>
+        <div class="service-card" data-delay="400">
+          <div class="service-icon">🔴</div>
+          <h3>الفرامل والإطارات</h3>
+          <p>فحص وتبديل الفرامل وتوازن العجلات لأمان قيادتك</p>
+          <div class="service-arrow">←</div>
+        </div>
+        <div class="service-card" data-delay="500">
+          <div class="service-icon">🏎</div>
+          <h3>فحص شامل</h3>
+          <p>فحص إلكتروني شامل لجميع أنظمة السيارة وتقرير مفصل بالحالة</p>
+          <div class="service-arrow">←</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="why-inner">
+        <div class="why-text">
+          <span class="section-tag">لماذا Car Fix؟</span>
+          <h2>نفرق عن غيرنا بالاحترافية</h2>
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feature-check">✓</div>
+              <div>
+                <h4>فنيون معتمدون</h4>
+                <p>فريقنا حاصل على أعلى المؤهلات والخبرة في صيانة السيارات</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-check">✓</div>
+              <div>
+                <h4>أسعار تنافسية</h4>
+                <p>أفضل جودة بأسعار معقولة تناسب جميع العملاء</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-check">✓</div>
+              <div>
+                <h4>ضمان على الشغل</h4>
+                <p>نضمن جميع أعمالنا ونلتزم بأعلى معايير الجودة</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-check">✓</div>
+              <div>
+                <h4>قطع غيار أصلية</h4>
+                <p>نستخدم قطع الغيار الأصلية والمعتمدة فقط</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-visual">
+          <div class="why-card-big">
+            <div class="big-icon">🏆</div>
+            <h3>الأفضل في طنطا</h3>
+            <p>ثقة أكثر من 1500 عميل راضي</p>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+          </div>
+          <div class="why-card-sm top">
+            <span>⚡</span>
+            <p>سرعة في الإنجاز</p>
+          </div>
+          <div class="why-card-sm bottom">
+            <span>🛡</span>
+            <p>ضمان الجودة</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">تواصل معنا</span>
+        <h2>احجز موعدك دلوقتي</h2>
+        <p>تواصل معنا وهنرد عليك في أسرع وقت</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="c-icon">📍</div>
+            <div>
+              <h4>العنوان</h4>
+              <p>طنطا، شارع البحر مع سعيد</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="c-icon">📞</div>
+            <div>
+              <h4>اتصل بنا</h4>
+              <p><a href="tel:01110607837">01110607837</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="c-icon">🕐</div>
+            <div>
+              <h4>مواعيد العمل</h4>
+              <p>السبت - الخميس: 8 ص - 9 م</p>
+            </div>
+          </div>
+          <a href="https://wa.me/201110607837" class="whatsapp-btn" target="_blank">
+            <span>💬</span> تواصل عبر واتساب
+          </a>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>أرسل رسالة</h3>
+          <div class="form-group">
+            <input type="text" placeholder="اسمك الكريم" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="رقم هاتفك" required />
+          </div>
+          <div class="form-group">
+            <select>
+              <option value="" disabled selected>اختر الخدمة</option>
+              <option>إصلاح الموتور</option>
+              <option>تغيير الزيت</option>
+              <option>صيانة التكييف</option>
+              <option>الكهرباء والبطاريات</option>
+              <option>الفرامل والإطارات</option>
+              <option>فحص شامل</option>
+              <option>أخرى</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="وصف المشكلة أو رسالتك..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">إرسال الطلب ✓</button>
+          <div class="form-success" id="formSuccess">✅ تم إرسال طلبك! هنتواصل معاك قريباً</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">🔧</span>
+          <span class="logo-text">CAR FIX</span>
+          <p>مركز متخصص في صيانة وإصلاح السيارات - طنطا</p>
+        </div>
+        <div class="footer-links">
+          <h4>روابط سريعة</h4>
+          <a href="#home">الرئيسية</a>
+          <a href="#services">خدماتنا</a>
+          <a href="#why-us">لماذا نحن</a>
+          <a href="#contact">تواصل معنا</a>
+        </div>
+        <div class="footer-contact">
+          <h4>تواصل معنا</h4>
+          <p>📞 01110607837</p>
+          <p>📍 طنطا، الغربية</p>
+          <a href="https://wa.me/201110607837" target="_blank">💬 واتساب</a>
+          <a href="dashboard.html" class="admin-link" style="display: block; margin-top: 1rem; color: #4ecdc4; text-decoration: none; font-weight: 600;">🔧 لوحة التحكم (Admin)</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Car Fix - جميع الحقوق محفوظة | طنطا، مصر</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
